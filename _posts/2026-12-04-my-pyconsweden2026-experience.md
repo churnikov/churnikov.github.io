@@ -65,7 +65,7 @@ The pickup point at my local supermarket couldn't help. I emailed StickerApp, wh
 
 ## 2. Collect speakers' phone numbers, especially the keynotes'
 
-We had a few close calls. An hour or two before one talk, the speaker still hadn't picked up their badge, so I had to call them. Luckily their phone number was in our email thread. Next time I'll collect numbers up front, and check that every speaker has actually registered.
+We had a few close calls. A few hours before one talk, the speaker still hadn't picked up their badge, so I had to call them. Luckily their phone number was in our email thread. Next time I'll collect numbers up front, and check that every speaker has actually registered.
 
 ## 3. Run a call for volunteers
 
